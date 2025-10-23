@@ -17,7 +17,7 @@ Aspects.of(app).add(
   })
 );
 
-const bookingAssistantStack = new BookingAssistantStack(app, 'BookingAssistantStack', {});
+const bookingAssistantStack = new BookingAssistantStack(app, `Agent-${process.env.CDK_DEFAULT_ACCOUNT}`, {});
 
 NagSuppressions.addResourceSuppressions(
   bookingAssistantStack,
