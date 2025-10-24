@@ -4,6 +4,7 @@
 import * as cdk from 'aws-cdk-lib';
 import { Construct } from 'constructs';
 import { aws_lex, aws_iam } from 'aws-cdk-lib';
+import { NagSuppressions } from 'cdk-nag';
 
 interface LexChatStackProps extends cdk.NestedStackProps {
   bedrockAgent: cdk.aws_bedrock.CfnAgent;
@@ -28,6 +29,17 @@ export class LexChatStack extends cdk.NestedStack {
         effect: aws_iam.Effect.ALLOW,
         actions: ['bedrock:InvokeAgent'],
         resources: [`arn:aws:bedrock:${this.region}:${this.account}:agent-alias/${bedrockAgent.attrAgentId}/${bedrockAgentAliasId}`],
+      })
+    );
+
+    role.addToPolicy(
+      new aws_iam.PolicyStatement({
+        effect: aws_iam.Effect.ALLOW,
+        actions: [
+          'polly:SynthesizeSpeech',
+          'polly:DescribeVoices'
+        ],
+        resources: ['*'],
       })
     );
 
@@ -70,5 +82,13 @@ export class LexChatStack extends cdk.NestedStack {
 
     this.botName = bot.name;
     this.botAliasArn = `arn:aws:lex:${this.region}:${this.account}:bot-alias/${bot.attrId}/TSTALIASID`;
+
+    // Suppress CDK Nag warning for Polly wildcard permissions
+    NagSuppressions.addResourceSuppressions(role, [
+      {
+        id: 'AwsSolutions-IAM5',
+        reason: 'Polly SynthesizeSpeech and DescribeVoices require wildcard permissions as they operate on voice resources that cannot be predetermined. This is required for Lex voice functionality.',
+      }
+    ], true);
   }
 }
