@@ -10,6 +10,7 @@ import * as bedrock from 'aws-cdk-lib/aws-bedrock';
 import * as fs from 'fs';
 import apiSchema from './api-schema.json';
 import { NagSuppressions } from 'cdk-nag';
+import { DatabaseSeeder } from './database-seeder';
 
 export class BookingAgentStack extends cdk.NestedStack {
   bedrockAgent: bedrock.CfnAgent;
@@ -131,6 +132,11 @@ export class BookingAgentStack extends cdk.NestedStack {
 
     this.bedrockAgent = englishAgent;
     this.bedrockAgentAliasId = 'TSTALIASID';
+
+    // Seed the database with sample tradespeople data
+    new DatabaseSeeder(this, 'DatabaseSeeder', {
+      tradesPersonsTable,
+    });
 
     // Suppress CDK-NAG rule for wildcard in log group resource
     NagSuppressions.addResourceSuppressions(

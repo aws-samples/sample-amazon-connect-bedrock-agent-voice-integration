@@ -17,7 +17,10 @@
             "application/json": {
               "schema": {
                 "type": "object",
-                "required": ["name", "city"],
+                "required": [
+                  "name",
+                  "city"
+                ],
                 "properties": {
                   "name": {
                     "type": "string",
@@ -40,9 +43,15 @@
                 "schema": {
                   "type": "object",
                   "properties": {
-                    "message": { "type": "string" },
-                    "name": { "type": "string" },
-                    "city": { "type": "string" }
+                    "message": {
+                      "type": "string"
+                    },
+                    "name": {
+                      "type": "string"
+                    },
+                    "city": {
+                      "type": "string"
+                    }
                   }
                 }
               }
@@ -67,9 +76,15 @@
                     "booking": {
                       "type": "object",
                       "properties": {
-                        "customerId": { "type": "string" },
-                        "name": { "type": "string" },
-                        "city": { "type": "string" }
+                        "customerId": {
+                          "type": "string"
+                        },
+                        "name": {
+                          "type": "string"
+                        },
+                        "city": {
+                          "type": "string"
+                        }
                       }
                     }
                   }
@@ -93,10 +108,18 @@
                 "schema": {
                   "type": "object",
                   "properties": {
-                    "currentDateTime": { "type": "string" },
-                    "currentDateTimeISO": { "type": "string" },
-                    "currentTimestamp": { "type": "number" },
-                    "formattedDate": { "type": "string" }
+                    "currentDateTime": {
+                      "type": "string"
+                    },
+                    "currentDateTimeISO": {
+                      "type": "string"
+                    },
+                    "currentTimestamp": {
+                      "type": "number"
+                    },
+                    "formattedDate": {
+                      "type": "string"
+                    }
                   }
                 }
               }
@@ -116,7 +139,10 @@
             "application/json": {
               "schema": {
                 "type": "object",
-                "required": ["trade", "city"],
+                "required": [
+                  "trade",
+                  "city"
+                ],
                 "properties": {
                   "trade": {
                     "type": "string",
@@ -144,16 +170,30 @@
                       "items": {
                         "type": "object",
                         "properties": {
-                          "tradesPersonId": { "type": "string" },
-                          "name": { "type": "string" },
-                          "trade": { "type": "string" },
-                          "hourlyRate": { "type": "number" },
-                          "city": { "type": "string" },
-                          "contactNumber": { "type": "string" }
+                          "tradesPersonId": {
+                            "type": "string"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          "trade": {
+                            "type": "string"
+                          },
+                          "hourlyRate": {
+                            "type": "number"
+                          },
+                          "city": {
+                            "type": "string"
+                          },
+                          "contactNumber": {
+                            "type": "string"
+                          }
                         }
                       }
                     },
-                    "count": { "type": "integer" }
+                    "count": {
+                      "type": "integer"
+                    }
                   }
                 }
               }
@@ -173,7 +213,11 @@
             "application/json": {
               "schema": {
                 "type": "object",
-                "required": ["tradesPersonId", "startSlot", "endSlot"],
+                "required": [
+                  "tradesPersonId",
+                  "startSlot",
+                  "endSlot"
+                ],
                 "properties": {
                   "tradesPersonId": {
                     "type": "string",
@@ -202,7 +246,9 @@
                   "properties": {
                     "availableTimeSlots": {
                       "type": "array",
-                      "items": { "type": "string" }
+                      "items": {
+                        "type": "string"
+                      }
                     }
                   }
                 }
@@ -223,7 +269,11 @@
             "application/json": {
               "schema": {
                 "type": "object",
-                "required": ["tradesPersonId", "timeSlot", "description"],
+                "required": [
+                  "tradesPersonId",
+                  "timeSlot",
+                  "description"
+                ],
                 "properties": {
                   "tradesPersonId": {
                     "type": "string",
@@ -250,14 +300,24 @@
                 "schema": {
                   "type": "object",
                   "properties": {
-                    "message": { "type": "string" },
+                    "message": {
+                      "type": "string"
+                    },
                     "booking": {
                       "type": "object",
                       "properties": {
-                        "bookingId": { "type": "string" },
-                        "tradesPersonName": { "type": "string" },
-                        "slot": { "type": "string" },
-                        "description": { "type": "string" }
+                        "bookingId": {
+                          "type": "string"
+                        },
+                        "tradesPersonName": {
+                          "type": "string"
+                        },
+                        "slot": {
+                          "type": "string"
+                        },
+                        "description": {
+                          "type": "string"
+                        }
                       }
                     }
                   }
@@ -284,11 +344,21 @@
                     "booking": {
                       "type": "object",
                       "properties": {
-                        "bookingId": { "type": "string" },
-                        "tradesPersonName": { "type": "string" },
-                        "tradesPersonTrade": { "type": "string" },
-                        "bookingDateTime": { "type": "string" },
-                        "description": { "type": "string" }
+                        "bookingId": {
+                          "type": "string"
+                        },
+                        "tradesPersonName": {
+                          "type": "string"
+                        },
+                        "tradesPersonTrade": {
+                          "type": "string"
+                        },
+                        "bookingDateTime": {
+                          "type": "string"
+                        },
+                        "description": {
+                          "type": "string"
+                        }
                       }
                     }
                   }
@@ -310,7 +380,9 @@
             "application/json": {
               "schema": {
                 "type": "object",
-                "required": ["bookingId"],
+                "required": [
+                  "bookingId"
+                ],
                 "properties": {
                   "bookingId": {
                     "type": "string",
@@ -329,9 +401,15 @@
                 "schema": {
                   "type": "object",
                   "properties": {
-                    "message": { "type": "string" },
-                    "bookingId": { "type": "string" },
-                    "status": { "type": "string" }
+                    "message": {
+                      "type": "string"
+                    },
+                    "bookingId": {
+                      "type": "string"
+                    },
+                    "status": {
+                      "type": "string"
+                    }
                   }
                 }
               }
@@ -351,7 +429,10 @@
             "application/json": {
               "schema": {
                 "type": "object",
-                "required": ["bookingId", "slot"],
+                "required": [
+                  "bookingId",
+                  "slot"
+                ],
                 "properties": {
                   "bookingId": {
                     "type": "string",
@@ -374,12 +455,24 @@
                 "schema": {
                   "type": "object",
                   "properties": {
-                    "message": { "type": "string" },
-                    "bookingId": { "type": "string" },
-                    "tradesPersonName": { "type": "string" },
-                    "oldSlot": { "type": "string" },
-                    "newSlot": { "type": "string" },
-                    "description": { "type": "string" }
+                    "message": {
+                      "type": "string"
+                    },
+                    "bookingId": {
+                      "type": "string"
+                    },
+                    "tradesPersonName": {
+                      "type": "string"
+                    },
+                    "oldSlot": {
+                      "type": "string"
+                    },
+                    "newSlot": {
+                      "type": "string"
+                    },
+                    "description": {
+                      "type": "string"
+                    }
                   }
                 }
               }
