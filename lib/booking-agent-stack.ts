@@ -94,7 +94,10 @@ export class BookingAgentStack extends cdk.NestedStack {
       ],
     });
 
-    const modelId = 'amazon.nova-micro-v1:0';
+    // const modelId = 'us.amazon.nova-pro-v1:0';
+    const modelId = 'us.amazon.nova-lite-v1:0';
+    // const modelId = 'us.amazon.nova-micro-v1:0';
+    // const modelId = 'us.anthropic.claude-3-5-haiku-20241022-v1:0';
 
     // Allow Bedrock agent to invoke the Lambda function
     lambdaAlias.grantInvoke(bedrockAgentRole);

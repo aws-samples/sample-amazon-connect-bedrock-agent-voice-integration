@@ -184,9 +184,6 @@
                           },
                           "city": {
                             "type": "string"
-                          },
-                          "contactNumber": {
-                            "type": "string"
                           }
                         }
                       }
