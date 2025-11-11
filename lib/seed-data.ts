@@ -10,52 +10,52 @@ export interface TradesPersonData {
 }
 
 export const UAE_TRADESPEOPLE_DATA: TradesPersonData[] = [
-  // Dubai - Premium rates due to high demand
-  { name: "Ahmed Al-Rashid", trade: "plumber", city: "dubai", hourlyRate: 150, contactNumber: "+971-50-123-4567" },
-  { name: "Mohammed Hassan", trade: "electrician", city: "dubai", hourlyRate: 180, contactNumber: "+971-50-234-5678" },
-  { name: "Omar Al-Zaabi", trade: "carpenter", city: "dubai", hourlyRate: 160, contactNumber: "+971-50-345-6789" },
-  { name: "Khalid Al-Mansoori", trade: "plumber", city: "dubai", hourlyRate: 140, contactNumber: "+971-50-456-7890" },
-  { name: "Saeed Al-Maktoum", trade: "electrician", city: "dubai", hourlyRate: 170, contactNumber: "+971-50-567-8901" },
-  { name: "Zayed Al-Falasi", trade: "carpenter", city: "dubai", hourlyRate: 155, contactNumber: "+971-50-678-9012" },
+  // London - Premium rates due to high demand
+  { name: "James Smith", trade: "plumber", city: "london", hourlyRate: 150, contactNumber: "+44-20-7123-4567" },
+  { name: "Oliver Johnson", trade: "electrician", city: "london", hourlyRate: 180, contactNumber: "+44-20-7234-5678" },
+  { name: "George Williams", trade: "carpenter", city: "london", hourlyRate: 160, contactNumber: "+44-20-7345-6789" },
+  { name: "Harry Brown", trade: "plumber", city: "london", hourlyRate: 140, contactNumber: "+44-20-7456-7890" },
+  { name: "Jack Jones", trade: "electrician", city: "london", hourlyRate: 170, contactNumber: "+44-20-7567-8901" },
+  { name: "Charlie Davis", trade: "carpenter", city: "london", hourlyRate: 155, contactNumber: "+44-20-7678-9012" },
 
-  // Abu Dhabi - Government capital, competitive rates
-  { name: "Rashid Al-Nahyan", trade: "plumber", city: "abu dhabi", hourlyRate: 155, contactNumber: "+971-50-789-0123" },
-  { name: "Hamdan Al-Qubaisi", trade: "electrician", city: "abu dhabi", hourlyRate: 175, contactNumber: "+971-50-890-1234" },
-  { name: "Sultan Al-Dhaheri", trade: "carpenter", city: "abu dhabi", hourlyRate: 165, contactNumber: "+971-50-901-2345" },
-  { name: "Majid Al-Suwaidi", trade: "plumber", city: "abu dhabi", hourlyRate: 145, contactNumber: "+971-50-012-3456" },
-  { name: "Nasser Al-Blooshi", trade: "electrician", city: "abu dhabi", hourlyRate: 185, contactNumber: "+971-50-123-4568" },
-  { name: "Khalifa Al-Mazrouei", trade: "carpenter", city: "abu dhabi", hourlyRate: 160, contactNumber: "+971-50-234-5679" },
+  // Paris - Competitive rates
+  { name: "Pierre Dubois", trade: "plumber", city: "paris", hourlyRate: 155, contactNumber: "+33-1-4123-4567" },
+  { name: "Jean Martin", trade: "electrician", city: "paris", hourlyRate: 175, contactNumber: "+33-1-4234-5678" },
+  { name: "Luc Bernard", trade: "carpenter", city: "paris", hourlyRate: 165, contactNumber: "+33-1-4345-6789" },
+  { name: "Marc Petit", trade: "plumber", city: "paris", hourlyRate: 145, contactNumber: "+33-1-4456-7890" },
+  { name: "Antoine Durand", trade: "electrician", city: "paris", hourlyRate: 185, contactNumber: "+33-1-4567-8901" },
+  { name: "Louis Leroy", trade: "carpenter", city: "paris", hourlyRate: 160, contactNumber: "+33-1-4678-9012" },
 
-  // Sharjah - Cultural capital, moderate rates
-  { name: "Abdulla Al-Qasimi", trade: "plumber", city: "sharjah", hourlyRate: 135, contactNumber: "+971-50-345-6780" },
-  { name: "Faisal Al-Midfa", trade: "electrician", city: "sharjah", hourlyRate: 165, contactNumber: "+971-50-456-7891" },
-  { name: "Tariq Al-Shamsi", trade: "carpenter", city: "sharjah", hourlyRate: 150, contactNumber: "+971-50-567-8902" },
-  { name: "Yousef Al-Nuaimi", trade: "plumber", city: "sharjah", hourlyRate: 130, contactNumber: "+971-50-678-9013" },
-  { name: "Salem Al-Ketbi", trade: "electrician", city: "sharjah", hourlyRate: 160, contactNumber: "+971-50-789-0124" },
+  // Berlin - Moderate rates
+  { name: "Hans Mueller", trade: "plumber", city: "berlin", hourlyRate: 135, contactNumber: "+49-30-2123-4567" },
+  { name: "Klaus Schmidt", trade: "electrician", city: "berlin", hourlyRate: 165, contactNumber: "+49-30-2234-5678" },
+  { name: "Wolfgang Fischer", trade: "carpenter", city: "berlin", hourlyRate: 150, contactNumber: "+49-30-2345-6789" },
+  { name: "Jurgen Weber", trade: "plumber", city: "berlin", hourlyRate: 130, contactNumber: "+49-30-2456-7890" },
+  { name: "Dieter Meyer", trade: "electrician", city: "berlin", hourlyRate: 160, contactNumber: "+49-30-2567-8901" },
 
-  // Ajman - Smaller emirate, competitive pricing
-  { name: "Hassan Al-Nuaimi", trade: "electrician", city: "ajman", hourlyRate: 160, contactNumber: "+971-50-890-1235" },
-  { name: "Ali Al-Rashid", trade: "carpenter", city: "ajman", hourlyRate: 145, contactNumber: "+971-50-901-2346" },
-  { name: "Ibrahim Al-Zaabi", trade: "plumber", city: "ajman", hourlyRate: 125, contactNumber: "+971-50-012-3457" },
-  { name: "Marwan Al-Shamsi", trade: "electrician", city: "ajman", hourlyRate: 155, contactNumber: "+971-50-123-4569" },
+  // Madrid - Competitive pricing
+  { name: "Carlos Garcia", trade: "electrician", city: "madrid", hourlyRate: 160, contactNumber: "+34-91-123-4567" },
+  { name: "Miguel Rodriguez", trade: "carpenter", city: "madrid", hourlyRate: 145, contactNumber: "+34-91-234-5678" },
+  { name: "Antonio Martinez", trade: "plumber", city: "madrid", hourlyRate: 125, contactNumber: "+34-91-345-6789" },
+  { name: "Jose Lopez", trade: "electrician", city: "madrid", hourlyRate: 155, contactNumber: "+34-91-456-7890" },
 
-  // Fujairah - East coast, specialized services
-  { name: "Saif Al-Sharqi", trade: "electrician", city: "fujairah", hourlyRate: 155, contactNumber: "+971-50-234-5680" },
-  { name: "Hamad Al-Dhaheri", trade: "carpenter", city: "fujairah", hourlyRate: 140, contactNumber: "+971-50-345-6781" },
-  { name: "Obaid Al-Ketbi", trade: "plumber", city: "fujairah", hourlyRate: 120, contactNumber: "+971-50-456-7892" },
-  { name: "Rashid Al-Tunaiji", trade: "electrician", city: "fujairah", hourlyRate: 150, contactNumber: "+971-50-567-8903" },
+  // Rome - Specialized services
+  { name: "Marco Rossi", trade: "electrician", city: "rome", hourlyRate: 155, contactNumber: "+39-06-6123-4567" },
+  { name: "Giuseppe Russo", trade: "carpenter", city: "rome", hourlyRate: 140, contactNumber: "+39-06-6234-5678" },
+  { name: "Francesco Ferrari", trade: "plumber", city: "rome", hourlyRate: 120, contactNumber: "+39-06-6345-6789" },
+  { name: "Alessandro Esposito", trade: "electrician", city: "rome", hourlyRate: 150, contactNumber: "+39-06-6456-7890" },
 
-  // Ras Al Khaimah - Northern emirate, affordable rates
-  { name: "Saqr Al-Qasimi", trade: "electrician", city: "ras al khaimah", hourlyRate: 150, contactNumber: "+971-50-678-9014" },
-  { name: "Khalifa Al-Tunaiji", trade: "carpenter", city: "ras al khaimah", hourlyRate: 135, contactNumber: "+971-50-789-0125" },
-  { name: "Mansour Al-Shamsi", trade: "plumber", city: "ras al khaimah", hourlyRate: 115, contactNumber: "+971-50-890-1236" },
-  { name: "Ahmed Al-Zaabi", trade: "carpenter", city: "ras al khaimah", hourlyRate: 130, contactNumber: "+971-50-901-2347" },
+  // Amsterdam - Affordable rates
+  { name: "Jan de Vries", trade: "electrician", city: "amsterdam", hourlyRate: 150, contactNumber: "+31-20-123-4567" },
+  { name: "Pieter van den Berg", trade: "carpenter", city: "amsterdam", hourlyRate: 135, contactNumber: "+31-20-234-5678" },
+  { name: "Klaas Jansen", trade: "plumber", city: "amsterdam", hourlyRate: 115, contactNumber: "+31-20-345-6789" },
+  { name: "Hendrik Bakker", trade: "carpenter", city: "amsterdam", hourlyRate: 130, contactNumber: "+31-20-456-7890" },
 
-  // Umm Al Quwain - Smallest emirate, budget-friendly
-  { name: "Ahmad Al-Mualla", trade: "electrician", city: "umm al quwain", hourlyRate: 145, contactNumber: "+971-50-012-3458" },
-  { name: "Mohammed Al-Ali", trade: "carpenter", city: "umm al quwain", hourlyRate: 130, contactNumber: "+971-50-123-4570" },
-  { name: "Rashid Al-Shamsi", trade: "plumber", city: "umm al quwain", hourlyRate: 110, contactNumber: "+971-50-234-5681" },
-  { name: "Saeed Al-Dhaheri", trade: "plumber", city: "umm al quwain", hourlyRate: 115, contactNumber: "+971-50-345-6782" },
+  // Brussels - Budget-friendly
+  { name: "Philippe Dubois", trade: "electrician", city: "brussels", hourlyRate: 145, contactNumber: "+32-2-123-4567" },
+  { name: "Luc Lambert", trade: "carpenter", city: "brussels", hourlyRate: 130, contactNumber: "+32-2-234-5678" },
+  { name: "Marc Peeters", trade: "plumber", city: "brussels", hourlyRate: 110, contactNumber: "+32-2-345-6789" },
+  { name: "Jean Janssens", trade: "plumber", city: "brussels", hourlyRate: 115, contactNumber: "+32-2-456-7890" },
 ];
 
 // Helper function to get tradespeople by city
@@ -80,7 +80,7 @@ export function getTradesPeopleByCityAndTrade(city: string, trade: string): Trad
   );
 }
 
-// Get all UAE cities covered
+// Get all cities covered
 export function getUAECities(): string[] {
   return [...new Set(UAE_TRADESPEOPLE_DATA.map(person => person.city))];
 }
